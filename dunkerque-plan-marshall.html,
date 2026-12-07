@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dunkerque et le Plan Marshall (1945–1951) – Musée HOP WW2</title>
+
+    <!-- META DESCRIPTION SEO -->
+    <meta name="description" content="Comprendre ce qu'est le Plan Marshall (1947–1951) et comment il s'articule avec la reconstruction de Dunkerque : aide d'urgence de 1945–1946, chalets américains, colis CARE et relance portuaire.">
+
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LB26FYS5CF"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', 'G-LB26FYS5CF');
+    </script>
+
+    <!-- STYLES -->
+    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="style-mobile.css?v=2">
+</head>
+
+<body>
+
+<!-- BREADCRUMB -->
+<nav class="breadcrumb">
+    <a href="index.html" style="color:white; font-weight:bold;">Accueil</a> › 
+    <a href="histoire-memoire.html" style="color:white; font-weight:bold;">Histoire & Mémoire</a> › 
+    <span style="color:white; font-weight:bold;">Dunkerque et le Plan Marshall</span>
+</nav>
+
+<!-- H1 SEO -->
+<h1 class="page-title">Dunkerque et le Plan Marshall – Reconstruire après le désastre (1945–1951)</h1>
+
+<header>
+    <nav>
+        <a href="index.html" style="color:white; font-weight:bold;">ACCUEIL</a>
+        <a href="collections.html" style="color:white; font-weight:bold;">COLLECTIONS</a>
+        <a href="guides.html" style="color:white; font-weight:bold;">GUIDES</a>
+        <a href="contact.html" style="color:white; font-weight:bold;">CONTACT</a>
+        <a href="mentions.html" style="color:white; font-weight:bold;">MENTIONS LÉGALES</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero-section" style="background-image:url('images/histoire-memoire/plan-marshall-dunkerque-hero.jpg');">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-title-block">
+        <h2 class="hero-title-line1">
+            DUNKERQUE & LE PLAN MARSHALL<br>RECONSTRUCTION ET GUERRE FROIDE
+        </h2>
+        <h3 class="hero-title-line2">
+            Comprendre l’aide américaine à l’Europe et son articulation avec la reconstruction de Dunkerque
+        </h3>
+    </div>
+</section>
+
+<div class="fiche-content">
+
+    <!-- PHOTO 1 : DESTRUCTIONS À DUNKERQUE -->
+    <img src="images/histoire-memoire/dunkerque-ruines-port.jpg"
+         class="fiche-image"
+         alt="Port et immeubles endommagés à Dunkerque à l'issue de la Seconde Guerre mondiale">
+
+    <!-- INTRODUCTION -->
+    <div class="fiche-block">
+        <h2 class="section-title">Introduction : un port meurtri face à l’immense chantier de l’après-guerre</h2>
+        <p>
+            À la fin de la <strong>Seconde Guerre mondiale</strong>, le bilan matériel à <strong>Dunkerque</strong>
+            est dramatique. Entre les destructions de 1940, l’occupation puis les longs mois de siège de la
+            « poche de Dunkerque » jusqu’en mai 1945, la ville et son port sont profondément ravagés, tandis que
+            des milliers de foyers doivent se reloger et que l’activité maritime doit repartir.
+        </p>
+        <p>
+            Dans la mémoire locale, l’aide américaine et le <strong>Plan Marshall</strong> sont souvent évoqués à
+            propos de l’après-guerre à Dunkerque. Pour bien comprendre cette période, il faut à la fois expliquer
+            <strong>ce qu’est véritablement le Plan Marshall</strong> (lancé à partir de 1947–1948) et le distinguer
+            des <strong>aides d’urgence arrivées dès 1945–1946</strong>.
+        </p>
+    </div>
+
+    <!-- PHOTO 2 : GEORGE MARSHALL À HARVARD -->
+    <img src="images/histoire-memoire/george-marshall-harvard-1947.jpg"
+         class="fiche-image"
+         alt="George C. Marshall à l'université Harvard en juin 1947 lors du lancement de l'idée du Plan Marshall">
+
+    <!-- SECTION 1 : QU'EST-CE QUE LE PLAN MARSHALL ? -->
+    <div class="fiche-block">
+        <h2 class="section-title">Qu’est-ce que le Plan Marshall ?</h2>
+        <p>
+            Le <strong>Plan Marshall</strong> (officiellement <em>European Recovery Program</em>, ou ERP) est un vaste
+            programme d’aide économique mis en place par les <strong>États-Unis</strong> pour aider l’Europe à se
+            relever après la Seconde Guerre mondiale. Il porte le nom du secrétaire d’État américain
+            <strong>George C. Marshall</strong>, qui en expose le principe le <strong>5 juin 1947</strong> à
+            l’université Harvard, pour une mise en œuvre de <strong>1948 à 1951–1952</strong>.
+        </p>
+        <ul>
+            <li><strong>Un contexte d’épuisement européen :</strong> en 1947, l’Europe manque de capitaux, de devises pour importer des matières premières, de vivres, d’énergie et d’équipements industriels ;</li>
+            <li><strong>Une enveloppe massive :</strong> sur environ quatre ans, l’aide représente autour de <strong>13 milliards de dollars</strong> de l’époque, composés très majoritairement de <strong>dons/subventions</strong> (environ 90 %) et d’une part minoritaire de <strong>prêts</strong> ;</li>
+            <li><strong>Des biens et des équipements :</strong> plutôt que de simples chèques sans affectation, l’aide finance surtout l’achat de produits américains essentiels (machines, tracteurs, locomotives, charbon, pétrole, blé, matières premières) nécessaires pour relancer la production.</li>
+        </ul>
+    </div>
+
+    <!-- SECTION 2 : OBJECTIFS ÉCONOMIQUES ET GUERRE FROIDE -->
+    <div class="fiche-block">
+        <h2 class="section-title">Pourquoi les États-Unis ont-ils lancé ce plan ? (Économie et Guerre froide)</h2>
+        <p>
+            Le Plan Marshall répond à plusieurs objectifs qui marquent le passage de l’après-guerre à la
+            <strong>Guerre froide</strong> :
+        </p>
+        <ul>
+            <li><strong>Stabiliser l’Europe de l’Ouest :</strong> éviter que la misère économique, les pénuries et le chômage ne nourrissent de graves crises sociales ou politiques dans des pays fragilisés comme la France ou l’Italie ;</li>
+            <li><strong>Soutenir l’économie américaine :</strong> maintenir des débouchés commerciaux pour l’industrie et l’agriculture des États-Unis après la fin de l’effort de guerre ;</li>
+            <li><strong>Créer une fracture Est–Ouest :</strong> bien que l’offre américaine ait été formellement ouverte à l’Europe, l’<strong>URSS</strong> de Staline la refuse et interdit aux pays d’Europe centrale et orientale sous son contrôle d’y participer, tandis que seize pays d’Europe occidentale acceptent l’aide (rejoints ensuite par l’Allemagne de l’Ouest).</li>
+        </ul>
+    </div>
+
+    <!-- PHOTO 3 : CONSTRUCTIONS PROVISOIRES À DUNKERQUE -->
+    <img src="images/histoire-memoire/dunkerque-provisoire-saint-eloi.jpg"
+         class="fiche-image"
+         alt="Constructions provisoires place Jean-Bart à Dunkerque devant l'église Saint-Éloi après la guerre">
+
+    <!-- SECTION 3 : AIDE D'URGENCE 1945–1946 ET CHALETS AMÉRICAINS -->
+    <div class="fiche-block">
+        <h2 class="section-title">À Dunkerque : aide d’urgence (1945–1946), chalets américains et Plan Marshall</h2>
+        <p>
+            Lorsqu’on évoque l’aide venue des États-Unis à Dunkerque, il est essentiel de distinguer deux phases
+            complémentaires :
+        </p>
+        <ul>
+            <li><strong>Dès 1945–1946 (avant le Plan Marshall) :</strong> face à la crise du logement et aux difficultés de ravitaillement après la Libération, des surplus et aides américains ainsi que des organisations comme <strong>CARE</strong> interviennent dès 1945–1946. À Dunkerque, fin 1945, arrivent ainsi les fameux <strong>« chalets américains »</strong> (<em>U.K.100</em>), logements préfabriqués offrant un toit provisoire aux familles sinistrées en attendant la reconstruction en dur ;</li>
+            <li><strong>À partir de 1948 (avec le Plan Marshall) :</strong> l’aide s’inscrit dans une reconstruction plus structurelle et la modernisation économique de la France et de ses infrastructures, aux côtés de l’action de l’État français et des services de la Reconstruction.</li>
+        </ul>
+    </div>
+
+    <!-- PHOTO 4 : COLIS ALIMENTAIRES CARE -->
+    <img src="images/histoire-memoire/aide-care-vivres.jpg"
+         class="fiche-image"
+         alt="Caisses et colis d'aide alimentaire CARE destinés aux populations après la Seconde Guerre mondiale">
+
+    <!-- PHOTO 5 : ÉQUIPEMENTS ET RELANCE ÉCONOMIQUE -->
+    <img src="images/histoire-memoire/plan-marshall-equipements.jpg"
+         class="fiche-image"
+         alt="Machines et équipements agricoles illustrant la relance économique de l'après-guerre">
+
+    <!-- SECTION 4 : RECONSTRUCTION PORTUAIRE ET HORIZON EUROPÉEN -->
+    <div class="fiche-block">
+        <h2 class="section-title">Un port stratégique dans la reconstruction et l’Europe d’après-guerre</h2>
+        <p>
+            Pour un port majeur comme <strong>Dunkerque</strong>, la sortie de guerre exige de remettre en service les
+            bassins, les quais, les accès maritimes et les échanges, tout en accompagnant la modernisation des
+            décennies suivantes.
+        </p>
+        <p>
+            En encourageant la coopération économique entre les pays bénéficiaires d’Europe occidentale (notamment via
+            l’<strong>OECE</strong> créée en 1948) et en soutenant la relance de la production et des équipements,
+            le Plan Marshall participe à la reconstruction d’après-guerre, à l’entrée dans les
+            <strong>Trente Glorieuses</strong> et aux premiers jalons de la construction européenne.
+        </p>
+    </div>
+
+    <!-- PHOTO 6 : CHANTIER DE RECONSTRUCTION LOURDE -->
+    <img src="images/histoire-memoire/reconstruction-chantier-acier.jpg"
+         class="fiche-image"
+         alt="Charpente métallique et chantier de reconstruction lourde après la Seconde Guerre mondiale">
+
+    <!-- ARCHIVE AUDIOVISUELLE EXTERNE (INA) -->
+    <div class="fiche-block">
+        <h2 class="section-title">Archive audiovisuelle à consulter</h2>
+        <p>
+            Pour prolonger la lecture avec une archive d’époque liée à la période du Plan Marshall et aux liens
+            avec Dunkerque, consultez la notice officielle sur le site de l’INA :
+        </p>
+        <p>
+            <a href="https://www.ina.fr/video/VDD09016159/et-c-est-arrive-ainsi-video.html"
+               target="_blank"
+               rel="noopener noreferrer"
+               style="color:white; font-weight:bold;">
+                Voir la vidéo « Et c'est arrivé ainsi » sur le site de l’INA ↗
+            </a>
+        </p>
+    </div>
+
+    <!-- LIENS INTERNES SEO (BLANC + GRAS) -->
+    <div class="fiche-block">
+        <h2 class="section-title">Voir aussi</h2>
+        <ul>
+            <li><a href="bateaux-operation-dynamo-princess-elizabeth.html" style="color:white; font-weight:bold;">Les bateaux de l’Opération Dynamo et le Princess Elizabeth (1940)</a></li>
+            <li><a href="institutions_internationales_1945.html" style="color:white; font-weight:bold;">Institutions internationales (1945–1948)</a></li>
+            <li><a href="denazification.html" style="color:white; font-weight:bold;">La dénazification</a></li>
+            <li><a href="histoire-memoire.html" style="color:white; font-weight:bold;">Toutes les fiches Histoire & Mémoire</a></li>
+        </ul>
+    </div>
+
+    <!-- RETOUR -->
+    <div style="text-align:center; margin-top:40px;">
+        <a href="histoire-memoire.html" class="menu-button" style="color:white; font-weight:bold;">⬅ Retour à Histoire & Mémoire</a>
+    </div>
+
+    <p style="text-align:center; margin-top:10px; font-size:18px; opacity:0.8;">
+        Page du Musée HOP WW2 – Section Histoire & Mémoire
+    </p>
+
+</div>
+
+<footer class="site-footer">
+    <div class="footer-line"></div>
+    <p>© 2026 Musée HOP WW2 – Tous droits réservés.</p>
+</footer>
+
+</body>
+</html>
